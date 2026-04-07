@@ -1,1 +1,1 @@
-module testvendor
+module github.com/caofujiang/testvendor
