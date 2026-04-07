@@ -16,3 +16,8 @@ func myFunc() {
 		fmt.Println("i =", 100/i)
 	}
 }
+
+func MyFunc() {
+	uuid := uuid.New()
+	fmt.Printf("MyFunc  Hello and welcome, %s!\n", uuid)
+}
